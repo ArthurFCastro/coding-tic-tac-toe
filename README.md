@@ -24,7 +24,7 @@ Este projeto consiste no desenvolvimento de um jogo da velha (Tic-Tac-Toe) utili
 
 Clone o repositório:
 
-    git clone URL_DO_REPOSITORIO
+    git clone https://github.com/ArthurFCastro/coding-tic-tac-toe.git
 
 Entre na pasta do projeto:
 
@@ -57,11 +57,12 @@ Para gerar a compilação:
 
 ## Equipe
 
-| Integrante         | Papel        | Contribuições |
-Arthur Felipe Castro  Desenvolvedor    
+| Integrante         | Papel |        Contribuições |
+Arthur Felipe Castro  Desenvolvedor
 ## Processo Git
 
 O projeto utiliza Git para controle de versão e GitHub para hospedagem.
 
 As alterações podem ser realizadas em branches específicas, utilizando commits descritivos e Pull Requests para revisão e integração à branch main.
+
 
